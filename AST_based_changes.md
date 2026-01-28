@@ -42,11 +42,11 @@ Then 	| an error with the text "overlapping changes are forbidden" is produced
 Discussion: When both sequences are removed, i.e., replaced by the empty string, do we want to accept that specific case?
 Discussion: When overlapping changes occur as contained changes, i.e., they are not performed/hidden, should we produce an error, a warning, or do nothing?
 
-Scenario: Combination of prepend and around
+## Scenario: Combination of prepend and around
 
-Scenario: Combination of append and around
+## Scenario: Combination of append and around
 
-Scenario: Combination of multiple prepends
+## Scenario: Combination of multiple prepends
 
 <img width="241" height="158" alt="image" src="https://github.com/user-attachments/assets/a8370ba2-ec73-4664-b50a-073f236f4200" />
 
