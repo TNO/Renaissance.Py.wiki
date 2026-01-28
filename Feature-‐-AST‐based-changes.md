@@ -8,7 +8,7 @@ In other words, applying append, prepend and around with the same text twice cou
 Discussion
 * Do we really want this or does it just enable "bad" transformations?
   We can always add it when needed!
-* What should be the default? Replace twice with same text a warning, but append, prepend, and around not idempotent.
+* What should be the default? Replace twice with same text a warning, but append, prepend, and around not idempotent?
 
 # Scenario: Contained changes
 
