@@ -14,7 +14,6 @@ In other words, applying append, prepend and around with the same text twice cou
 Larger changes hide smaller ones
 
 Given | a   programming language
--- | --
 and | a   source file written in that programming language
 and | an AST   extracted from that source file without errors
 and | a node   of that AST
@@ -30,7 +29,6 @@ Then | in the   modified source file that node is replaced by the given text and
 Changes cannot overlap
 
 Given 	| a programming language
--- | --
 and	| a source file written in that programming language
 and	| an AST extracted from that source file without errors
 and	| two sequences of nodes of that AST that partly overlap
@@ -49,7 +47,6 @@ Scenario: Combination of multiple prepends
 <img width="241" height="158" alt="image" src="https://github.com/user-attachments/assets/a8370ba2-ec73-4664-b50a-073f236f4200" />
 
 Given 	| a programming language
--- | --
 and	| a source file written in that programming language
 and	| a string not contained in that source file
 and	| an AST extracted from that source file without errors
@@ -62,7 +59,6 @@ Then 	| in the modified source file the concatenation of that string with "node"
 ## Scenario: Combination of multiple appends
 
 Given 	| a programming language
--- | --
 and	| a source file written in that programming language
 and	| a string not contained in that source file
 and	| an AST extracted from that source file without errors
