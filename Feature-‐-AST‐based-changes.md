@@ -48,7 +48,37 @@ Discussion:
 
 # Scenario: Combination of prepend and around
 
+Three cases
+1. on the same node
+2. on a node and a descendant of that node
+3. on unrelated nodes
+
+## Case 1
+Prepend before around
+
+## Case 2
+Around of node always before prepend of descendant of that node
+Prepend of node always before around of descendant of that node
+
+## Case 3
+No interaction possible, so nothing to specify
+
 # Scenario: Combination of append and around
+
+Three cases
+1. on the same node
+2. on a node and a descendant of that node
+3. on unrelated nodes
+
+## Case 1
+Append after around
+
+## Case 2
+Around of node always after append of descendant of that node
+Append of node always after around of descendant of that node
+
+## Case 3
+No interaction possible, so nothing to specify
 
 # Scenario: Combination of multiple prepends
 
