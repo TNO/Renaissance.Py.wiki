@@ -1,13 +1,11 @@
-# Feature: AST-based changes
-
-## Scenario: Identical changes
+# Scenario: Identical changes
 
 The behaviour of identical changes should be configurable.
 * Replacing an AST node with the same text twice could result in an error, a warning, or nothing at all.
 * Append, prepend and around can be configured as [idempotent](https://en.wikipedia.org/wiki/Idempotence) or not.
 In other words, applying append, prepend and around with the same text twice could result in the text be insert once or twice, depending on the configuration.  
 
-## Scenario: Contained changes
+# Scenario: Contained changes
 
 <img width="330" height="178" alt="image" src="https://github.com/user-attachments/assets/98ae3cb8-cc16-40ee-8f79-6c5f3e27b281" />
 
@@ -26,7 +24,7 @@ Then | in the   modified source file that node is replaced by the given text and
 
 
 
-## Scenario: Overlapping changes
+# Scenario: Overlapping changes
 
 Changes cannot overlap
 
@@ -43,11 +41,11 @@ Discussion:
 * When both sequences are removed, i.e., replaced by the empty string, do we want to accept that specific case?
 * When overlapping changes occur as contained changes, i.e., they are not performed/hidden, should we produce an error, a warning, or do nothing?
 
-## Scenario: Combination of prepend and around
+# Scenario: Combination of prepend and around
 
-## Scenario: Combination of append and around
+# Scenario: Combination of append and around
 
-## Scenario: Combination of multiple prepends
+# Scenario: Combination of multiple prepends
 
 <img width="241" height="158" alt="image" src="https://github.com/user-attachments/assets/a8370ba2-ec73-4664-b50a-073f236f4200" />
 
@@ -66,7 +64,7 @@ Then 	| in the modified source file the concatenation of that string with "node"
 Discussion:
 * Alternative for then step: In the transformed source file the concatenation prepended before that node occurs before the concatenation prepended before that descendant
 
-## Scenario: Combination of multiple appends
+# Scenario: Combination of multiple appends
 
 BDD keyword | step description
 -- | --
@@ -80,7 +78,7 @@ When 	| that node is append by a concatenation of that string with "node"
 and	| that descendant is appended by a concatenation of that string with "descendant"
 Then 	| in the modified source file the concatenation of that string with "node" occurs after the concatenation of that string with "descendant"  
 
-## Scenario: Combination of multiple arounds
+# Scenario: Combination of multiple arounds
 
 
 Scenario: Combination of append and prepend on consecutive nodes
