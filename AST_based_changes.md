@@ -1,0 +1,85 @@
+# Feature: AST-based changes
+
+## Scenario: Identical changes
+
+The behaviour of identical changes should be configurable.
+* Replacing an AST node with the same text twice could result in an error, a warning, or nothing at all.
+* Append, prepend and around can be configured as [idempotent](https://en.wikipedia.org/wiki/Idempotence) or not.
+In other words, applying append, prepend and around with the same text twice could result in the text be insert once or twice, depending on the configuration.  
+
+## Scenario: Contained changes
+
+<img width="330" height="178" alt="image" src="https://github.com/user-attachments/assets/98ae3cb8-cc16-40ee-8f79-6c5f3e27b281" />
+
+Larger changes hide smaller ones
+
+Given | a   programming language
+-- | --
+and | a   source file written in that programming language
+and | an AST   extracted from that source file without errors
+and | a node   of that AST
+and | a   sequence of descendant nodes of that node
+When | that   node is replaced by a text
+and | Rewrites,   i.e., append, prepend, around, and replace, are performed on that sequence of   descendant nodes
+Then | in the   modified source file that node is replaced by the given text and all rewrites   on that sequence of descendant nodes are not performed / hidden
+
+
+
+## Scenario: Overlapping changes
+
+Changes cannot overlap
+
+Given 	a programming language
+and	a source file written in that programming language
+and	an AST extracted from that source file without errors
+and	two sequences of nodes of that AST that partly overlap
+When 	both sequences are replaced with a string
+Then 	an error with the text "overlapping changes are forbidden" is produced   
+Discussion: When both sequences are removed, i.e., replaced by the empty string, do we want to accept that specific case?
+Discussion: When overlapping changes occur as contained changes, i.e., they are not performed/hidden, should we produce an error, a warning, or do nothing?
+
+Scenario: Combination of prepend and around
+
+Scenario: Combination of append and around
+
+Scenario: Combination of multiple prepends
+
+
+Given 	| a programming language
+-- | --
+and	| a source file written in that programming language
+and	| a string not contained in that source file
+and	| an AST extracted from that source file without errors
+and	| a node of that AST
+and	| a descendant of that node
+When 	| that node is prepended by a concatenation of that string with "node"
+and	| that descendant is prepended by a concatenation of that string with "descendant"
+Then 	| in the modified source file the concatenation of that string with "node" occurs before the concatenation of that string with "descendant"  
+
+## Scenario: Combination of multiple appends
+
+Given 	| a programming language
+-- | --
+and	| a source file written in that programming language
+and	| a string not contained in that source file
+and	| an AST extracted from that source file without errors
+and	| a node of that AST
+and	| a descendant of that node
+When 	| that node is append by a concatenation of that string with "node"
+and	| that descendant is appended by a concatenation of that string with "descendant"
+Then 	| in the modified source file the concatenation of that string with "node" occurs after the concatenation of that string with "descendant"  
+
+## Scenario: Combination of multiple arounds
+
+
+Scenario: Combination of append and prepend on consecutive nodes
+
+
+ Given 	a programming language
+and	a source file written in that programming language
+and	a string not contained in that source file
+and	an AST extracted from that source file without errors
+and	two consecutive nodes of that AST
+When 	the first node is append by a concatenation of that string with "node"
+and	the second node is prepended by a concatenation of that string with "descendant"
+Then 	in the modified source file the concatenation of that string with "node" occurs before the concatenation of that string with "descendant"
