@@ -29,12 +29,14 @@ Then | in the   modified source file that node is replaced by the given text and
 
 Changes cannot overlap
 
-Given 	a programming language
-and	a source file written in that programming language
-and	an AST extracted from that source file without errors
-and	two sequences of nodes of that AST that partly overlap
-When 	both sequences are replaced with a string
-Then 	an error with the text "overlapping changes are forbidden" is produced   
+Given 	| a programming language
+-- | --
+and	| a source file written in that programming language
+and	| an AST extracted from that source file without errors
+and	| two sequences of nodes of that AST that partly overlap
+When 	| both sequences are replaced with a string
+Then 	| an error with the text "overlapping changes are forbidden" is produced   
+
 Discussion: When both sequences are removed, i.e., replaced by the empty string, do we want to accept that specific case?
 Discussion: When overlapping changes occur as contained changes, i.e., they are not performed/hidden, should we produce an error, a warning, or do nothing?
 
