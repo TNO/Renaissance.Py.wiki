@@ -63,6 +63,9 @@ When 	| that node is prepended by a concatenation of that string with "node"
 and	| that descendant is prepended by a concatenation of that string with "descendant"
 Then 	| in the modified source file the concatenation of that string with "node" occurs before the concatenation of that string with "descendant"  
 
+Discussion:
+* Alternative for then step: In the transformed source file the concatenation prepended before that node occurs before the concatenation prepended before that descendant
+
 ## Scenario: Combination of multiple appends
 
 BDD keyword | step description
