@@ -3,7 +3,7 @@
 The behaviour of identical changes should be configurable.
 * Replacing an AST node with the same text twice could result in an error, a warning, or nothing at all.
 * Append, prepend and around can be configured as [idempotent](https://en.wikipedia.org/wiki/Idempotence) or not.
-In other words, applying append, prepend and around with the same text twice could result in the text be insert once or twice, depending on the configuration.  
+In other words, applying append, prepend and around with the same text twice could result in the text be insert once, with/without warning, or twice, depending on the configuration.
 
 Discussion
 * Do we really want this or does it just enable "bad" transformations?
