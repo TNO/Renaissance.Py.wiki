@@ -57,8 +57,8 @@ Three cases
 Prepend before around
 
 ## Case 2
-Around of node always before prepend of descendant of that node
-Prepend of node always before around of descendant of that node
+* Around of node always before prepend of descendant of that node
+* Prepend of node always before around of descendant of that node
 
 ## Case 3
 No interaction possible, so nothing to specify
@@ -74,8 +74,8 @@ Three cases
 Append after around
 
 ## Case 2
-Around of node always after append of descendant of that node
-Append of node always after around of descendant of that node
+* Around of node always after append of descendant of that node
+* Append of node always after around of descendant of that node
 
 ## Case 3
 No interaction possible, so nothing to specify
