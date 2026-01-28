@@ -5,6 +5,11 @@ The behaviour of identical changes should be configurable.
 * Append, prepend and around can be configured as [idempotent](https://en.wikipedia.org/wiki/Idempotence) or not.
 In other words, applying append, prepend and around with the same text twice could result in the text be insert once or twice, depending on the configuration.  
 
+Discussion
+* Do we really want this or does it just enable "bad" transformations?
+  We can always add it when needed!
+* What should be the default? Replace twice with same text a warning, but append, prepend, and around not idempotent.
+
 # Scenario: Contained changes
 
 <img width="330" height="178" alt="image" src="https://github.com/user-attachments/assets/98ae3cb8-cc16-40ee-8f79-6c5f3e27b281" />
