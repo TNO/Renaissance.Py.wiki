@@ -13,6 +13,8 @@ In other words, applying append, prepend and around with the same text twice cou
 
 Larger changes hide smaller ones
 
+BDD keyword | step description
+-- | --
 Given | a   programming language
 and | a   source file written in that programming language
 and | an AST   extracted from that source file without errors
@@ -28,6 +30,8 @@ Then | in the   modified source file that node is replaced by the given text and
 
 Changes cannot overlap
 
+BDD keyword | step description
+-- | --
 Given 	| a programming language
 and	| a source file written in that programming language
 and	| an AST extracted from that source file without errors
@@ -46,6 +50,8 @@ Scenario: Combination of multiple prepends
 
 <img width="241" height="158" alt="image" src="https://github.com/user-attachments/assets/a8370ba2-ec73-4664-b50a-073f236f4200" />
 
+BDD keyword | step description
+-- | --
 Given 	| a programming language
 and	| a source file written in that programming language
 and	| a string not contained in that source file
@@ -58,6 +64,8 @@ Then 	| in the modified source file the concatenation of that string with "node"
 
 ## Scenario: Combination of multiple appends
 
+BDD keyword | step description
+-- | --
 Given 	| a programming language
 and	| a source file written in that programming language
 and	| a string not contained in that source file
@@ -75,7 +83,8 @@ Scenario: Combination of append and prepend on consecutive nodes
 
 <img width="288" height="92" alt="image" src="https://github.com/user-attachments/assets/ac7de9f6-b58a-46a1-b24b-9c7b7ee0feb9" />
 
-
+BDD keyword | step description
+-- | --
  Given 	| a programming language
 and	| a source file written in that programming language
 and	| a string not contained in that source file
