@@ -28,7 +28,7 @@ So the sequence of arguments `0,3` is found in `f(0,3)`, `g(0,3,1)`, `h(1,0,3)`,
 
 # Scenario: Illegal sequence patterns
 
-As we are already looking for (sub)sequences, starting or ending a pattern with multi placeholders is considered an error.
+As we are already looking for (sub)sequences, starting or ending a `find` pattern with multi placeholders is considered an error.
 
 Discussion:
 Do we want exceptions for
