@@ -136,7 +136,7 @@ Three cases
 
 ## Case 2
 
-###Example
+### Example
 Given the addition `a + b` and two changes
 1. the variable `a` should be wrapped in a call to `abs`, i.e., surrounded by `abs(` and `)`
 2. the addition should be wrapped in a call to `exp`, i.e., surrounded by `exp(` and `)`
@@ -160,7 +160,7 @@ When 	| the first node is append by a concatenation of that string with "node"
 and	| the second node is prepended by a concatenation of that string with "descendant"
 Then 	| in the modified source file the concatenation of that string with "node" occurs before the concatenation of that string with "descendant"
 
-###Example
+### Example
 Given the two statements in C++ `i++;++j;` and two changes
 1. Append to each statement of a postfix increment operator, the comment `/* postfix increment */`
 2. Prepend to each statement of a prefix increment operator, the comment `/* prefix increment */`
