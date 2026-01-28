@@ -52,6 +52,13 @@ Discussion:
 
 # Scenario: Combination of multiple prepends
 
+Three cases
+1. on the same node
+2. on a node and a descendant of that node
+3. on unrelated nodes
+
+## Case 2
+
 <img width="241" height="158" alt="image" src="https://github.com/user-attachments/assets/a8370ba2-ec73-4664-b50a-073f236f4200" />
 
 BDD keyword | step description
@@ -71,6 +78,13 @@ Discussion:
 
 # Scenario: Combination of multiple appends
 
+Three cases
+1. on the same node
+2. on a node and a descendant of that node
+3. on unrelated nodes
+
+## Case 2
+
 BDD keyword | step description
 -- | --
 Given 	| a programming language
@@ -85,8 +99,20 @@ Then 	| in the modified source file the concatenation of that string with "node"
 
 # Scenario: Combination of multiple arounds
 
+Three cases
+1. on the same node
+2. on a node and a descendant of that node
+3. on unrelated nodes
 
-Scenario: Combination of append and prepend on consecutive nodes
+## Case 2
+
+Example: Given the addition `a + b` and two changes
+1. the variable `a` should be wrapped in a call to `abs`
+2. the addition should be wrapped in a call to `exp`
+Note that both the variable `a` and the addition start at the same position in the source code. 
+The expected output is `exp(abs(a) + b)` and NOT `abs(exp(a) + b)`.
+
+# Scenario: Combination of append and prepend on consecutive nodes
 
 <img width="288" height="92" alt="image" src="https://github.com/user-attachments/assets/ac7de9f6-b58a-46a1-b24b-9c7b7ee0feb9" />
 
