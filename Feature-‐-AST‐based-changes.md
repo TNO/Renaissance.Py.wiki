@@ -107,9 +107,11 @@ Three cases
 ## Case 2
 
 Example: Given the addition `a + b` and two changes
-1. the variable `a` should be wrapped in a call to `abs`
-2. the addition should be wrapped in a call to `exp`
+1. the variable `a` should be wrapped in a call to `abs`, i.e., surrounded by `abs(` and `)`
+2. the addition should be wrapped in a call to `exp`, i.e., surrounded by `exp(` and `)`
+
 Note that both the variable `a` and the addition start at the same position in the source code. 
+
 The expected output is `exp(abs(a) + b)` and NOT `abs(exp(a) + b)`.
 
 # Scenario: Combination of append and prepend on consecutive nodes
