@@ -32,8 +32,10 @@ As we are already looking for (sub)sequences, starting or ending a `find` patter
 
 Discussion:
 Do we want exceptions for
-* Using back references in chained finds, in other words allow assigned multi placeholders that already have a value from an earlier find/match?
 * Expressing constraints, like `$$args, $$args` to find cases like above, e.g., `0,3,0,3`?
+  * Do we want `$$args, $$args` to find empty sequences, e.g., in a function call without arguments, like `f()`?
+  * Is it acceptable to require `$arg, $$after, $arg, $$after`? I.e., starting with multi placeholder is an error and ending with multi placeholder is an error unless it is a back reference (in this pattern) 
+* Using back references in chained finds, in other words allow assigned multi placeholders that already have a value from an earlier find/match?
 
  
 
