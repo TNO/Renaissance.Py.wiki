@@ -1,2 +1,2 @@
-* [AST-based changes](Feature-‐-AST‐based-changes)
+* [AST-aware changes](Feature-‐-AST‐aware-changes)
 * [File properties](Feature---File-properties)
