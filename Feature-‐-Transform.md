@@ -1,2 +1,2 @@
 * [AST-aware changes](Transform-‐-AST‐aware-changes)
-* [File properties](Feature---File-properties)
+* [File properties](Transform---File-properties)
