@@ -26,16 +26,12 @@ we are looking for all (sub)sequences that match the sequence.
 
 So the sequence of arguments `0,3` is found in `f(0,3)`, `g(0,3,1)`, `h(1,0,3)`, and even twice in `k(0,3,0,3)`.
 
-# Scenario: Illegal sequence patterns
+# Scenario: Illegal find-patterns
 
-As we are already looking for (sub)sequences, starting or ending a `find` pattern with multi placeholders is considered an error.
+As we are already looking for (sub)sequences, starting and/or ending a `find` pattern with a `unconstrainted` multi placeholders is considered an error.
 
-Discussion:
-Do we want exceptions for
-* Expressing constraints, like `$$args, $$args` to find cases like above, e.g., `0,3,0,3`?
-  * Do we want `$$args, $$args` to find empty sequences, e.g., in a function call without arguments, like `f()`?
-  * Is it acceptable to require `$arg, $$after, $arg, $$after`? I.e., starting with multi placeholder is an error and ending with multi placeholder is an error unless it is a back reference (in this pattern) 
-* Using back references in chained finds, in other words allow assigned multi placeholders that already have a value from an earlier find/match?
-
- 
-
+We allow for the following kind of constraints
+* Equivalence
+  * For example, `$$args, $$args` to find argument lists in `f(0,3,0,3)`, `g(3,0,3,0,3)`, and `h()`.
+* Back references
+  * A back reference in a chained find uses the assigned value from an earlier find or match.
