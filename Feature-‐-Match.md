@@ -25,3 +25,8 @@ Three cases
 # Scenario: Multiple assignments of placeholders
 
 * E.g., in patterns like `$f($$before, $arg, $$after)`
+
+# Legality of match-patterns
+
+For exact matching, we currently accept all patterns.
+In other words, no illegal `match` pattern exists.
