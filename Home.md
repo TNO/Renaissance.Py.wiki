@@ -1,6 +1,4 @@
-Welcome to the Renaissance-Experiments wiki!
-
-[Requirements](Requirements)
+We don't use the wiki.
 
 
 
